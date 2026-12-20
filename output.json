@@ -1,0 +1,261 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "ok",
+    "company_overview": "Postman is an AI-native platform for API engineering that helps users build, test, and automate APIs with built-in tools for agents. The platform provides features such as mock servers, performance testing, and context graphs to enable developers to move from development to production faster.",
+    "target_audience": "Developers and organizations that build and ship APIs.",
+    "contact_points": [
+      {
+        "email": "info@postman.com",
+        "source_url": "https://www.postman.com/company/about-postman"
+      },
+      {
+        "email": "info-jp@postman.com",
+        "source_url": "https://www.postman.com/company/about-postman"
+      },
+      {
+        "email": "help@postman.com",
+        "source_url": "https://www.postman.com/company/contact-sales"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "role": "CEO/Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "evidence": {
+          "url": "https://www.postman.com/company/press-media",
+          "quote": "Abhinav Asthana CEO/Co-Founder"
+        }
+      },
+      {
+        "name": "Ankit Sobti",
+        "role": "CTO/Co-Founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "evidence": {
+          "url": "https://www.postman.com/company/press-media",
+          "quote": "Ankit Sobti CTO/Co-Founder"
+        }
+      },
+      {
+        "name": "Abhijit Kane",
+        "role": "Product Architect/Co-Founder",
+        "linkedin_url": null,
+        "evidence": {
+          "url": "https://www.postman.com/company/press-media",
+          "quote": "Abhijit Kane Product Architect/Co-Founder"
+        }
+      }
+    ],
+    "data_confidence_score": 1.0,
+    "coverage": {
+      "overview": true,
+      "audience": true,
+      "public_contact": true,
+      "leadership": true,
+      "linkedin": true
+    },
+    "overview_evidence": [
+      {
+        "url": "https://www.postman.com/",
+        "quote": "API engineering for your agents Move from development to production faster, with higher accuracy and fewer tokens. Context, simulation, and verification for every agent."
+      },
+      {
+        "url": "https://www.postman.com/product",
+        "quote": "Postman: API engineering for your agents Postman is the AI-native platform for API engineering. Give your agents the skills and context to go from development to production faster, with fewer tokens. Postman is the AI-native platform for API engineering. Give your agents the skills, context, and security to go from development to production faster, with higher accuracy and fewer tokens."
+      }
+    ],
+    "audience_evidence": [
+      {
+        "url": "https://www.postman.com/company/about-postman",
+        "quote": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster."
+      }
+    ],
+    "pages_crawled": [
+      "https://www.postman.com/",
+      "https://www.postman.com/company/about-postman",
+      "https://www.postman.com/company/press-media",
+      "https://www.postman.com/pricing",
+      "https://www.postman.com/product",
+      "https://www.postman.com/company/contact-sales",
+      "https://www.postman.com/company/contact-us",
+      "https://www.postman.com/customer-stories/anonymized"
+    ],
+    "pages_attempted": 8,
+    "context_characters": 12733,
+    "usage": {
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "requests": 1,
+      "input_tokens": 3537,
+      "output_tokens": 489,
+      "estimated_api_cost_usd": 0.0
+    },
+    "issues": []
+  },
+  {
+    "domain": "supabase.com",
+    "status": "ok",
+    "company_overview": "Supabase is a Postgres development platform that provides production-grade applications with features like Authentication, instant APIs, Realtime, Functions, Storage, and Vector embeddings. It allows users to build projects starting with a full Postgres database while offering tools to store files, synchronize data in real-time, and integrate machine learning models.",
+    "target_audience": "Developers and startups who want to build production-ready applications using PostgreSQL without managing complex infrastructure.",
+    "contact_points": [
+      {
+        "email": "legal@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "privacy@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "abuse@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "security@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      },
+      {
+        "email": "help-events@supabase.com",
+        "source_url": "https://supabase.com/contact-us"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Paul Copplestone",
+        "role": "CEO and Co-Founder",
+        "linkedin_url": null,
+        "evidence": {
+          "url": "https://supabase.com/blog/supabase-series-f",
+          "quote": "Paul Copplestone CEO and Co-Founder"
+        }
+      }
+    ],
+    "data_confidence_score": 0.95,
+    "coverage": {
+      "overview": true,
+      "audience": true,
+      "public_contact": true,
+      "leadership": true,
+      "linkedin": false
+    },
+    "overview_evidence": [
+      {
+        "url": "https://supabase.com/",
+        "quote": "Supabase | The Postgres Development Platform Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free."
+      },
+      {
+        "url": "https://supabase.com/",
+        "quote": "Postgres Database Every project is a full Postgres database, the world's most trusted relational database."
+      }
+    ],
+    "audience_evidence": [
+      {
+        "url": "https://supabase.com/",
+        "quote": "Build in a weekend Scale to millions Start your project with a Postgres database. Add Authentication, Data APIs, Edge Functions, Realtime Data, Storage, and Vector embeddings."
+      },
+      {
+        "url": "https://supabase.com/company",
+        "quote": "Supabase is the community that builds the infrastructure for your applications. Build using Supabase for any size project—from a new startup to even large growing companies Join one of the world's fastest growing open source communities."
+      }
+    ],
+    "pages_crawled": [
+      "https://supabase.com/",
+      "https://supabase.com/company",
+      "https://supabase.com/contact-us",
+      "https://supabase.com/careers",
+      "https://supabase.com/blog/supabase-series-f",
+      "https://supabase.com/pricing",
+      "https://supabase.com/support",
+      "https://supabase.com/brand"
+    ],
+    "pages_attempted": 8,
+    "context_characters": 11831,
+    "usage": {
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "requests": 2,
+      "input_tokens": 3734,
+      "output_tokens": 397,
+      "estimated_api_cost_usd": 0.0
+    },
+    "issues": []
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "ok",
+    "company_overview": "Vapi is a platform that enables developers to build, test, and deploy advanced voice AI agents in minutes by handling the underlying telephony infrastructure. The service provides tools for orchestration, real-time monitoring, and enterprise-grade configurability to help businesses create conversational voice solutions.",
+    "target_audience": "Developers and businesses looking to create or scale conversational voice AI agents for customer support and other use cases.",
+    "contact_points": [
+      {
+        "email": "support@vapi.ai",
+        "source_url": "https://vapi.ai/support"
+      }
+    ],
+    "leadership": [
+      {
+        "name": "Jordan Dearsley",
+        "role": "Founder & CEO @ Vapi",
+        "linkedin_url": null,
+        "evidence": {
+          "url": "https://vapi.ai/vapicon-2026",
+          "quote": "Jordan Dearsley Founder & CEO @ Vapi"
+        }
+      },
+      {
+        "name": "Nikhil Gupta",
+        "role": "Founder & CTO @ Vapi",
+        "linkedin_url": null,
+        "evidence": {
+          "url": "https://vapi.ai/vapicon-2026",
+          "quote": "Nikhil Gupta Founder & CTO @ Vapi"
+        }
+      }
+    ],
+    "data_confidence_score": 0.95,
+    "coverage": {
+      "overview": true,
+      "audience": true,
+      "public_contact": true,
+      "leadership": true,
+      "linkedin": false
+    },
+    "overview_evidence": [
+      {
+        "url": "https://vapi.ai/",
+        "quote": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI."
+      },
+      {
+        "url": "https://vapi.ai/",
+        "quote": "Your agents, your rules. Build, deploy, and improve voice agents as fast as you ship."
+      }
+    ],
+    "audience_evidence": [
+      {
+        "url": "https://vapi.ai/",
+        "quote": "Build, test, and deploy advanced voice AI agents in minutes with Vapi. The platform for developers creating conversational voice AI."
+      }
+    ],
+    "pages_crawled": [
+      "https://vapi.ai/",
+      "https://vapi.ai/vapicon-2026",
+      "https://vapi.ai/vapicon-2025",
+      "https://vapi.ai/pricing",
+      "https://vapi.ai/blog/series-b",
+      "https://vapi.ai/sales",
+      "https://vapi.ai/support",
+      "https://vapi.ai/careers"
+    ],
+    "pages_attempted": 8,
+    "context_characters": 11274,
+    "usage": {
+      "provider": "ollama",
+      "model": "qwen3.5:4b",
+      "requests": 1,
+      "input_tokens": 3391,
+      "output_tokens": 482,
+      "estimated_api_cost_usd": 0.0
+    },
+    "issues": []
+  }
+]
