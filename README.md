@@ -2,7 +2,7 @@
 
 A Python CLI that turns public company websites into structured lead records. It returns a two-sentence company overview, the target audience, public team inboxes, and leadership with LinkedIn profiles where available. The JSON includes source URLs and evidence quotes for review.
 
-[Watch the walkthrough](https://github.com/dudejamanan/lead-enrichment-agent/releases/tag/walkthrough).
+[Watch the narrated walkthrough (2:07, MP4)](https://github.com/dudejamanan/lead-enrichment-agent/releases/download/walkthrough/Manan-Dudeja-SoftwareBrio-Walkthrough.mp4).
 
 ## Run it locally
 
