@@ -2,6 +2,8 @@
 
 A Python CLI that turns public company websites into structured lead records. It returns a two-sentence company overview, the target audience, public team inboxes, and leadership with LinkedIn profiles where available. The JSON includes source URLs and evidence quotes for review.
 
+[Watch the walkthrough](https://github.com/dudejamanan/lead-enrichment-agent/releases/tag/walkthrough).
+
 ## Run it locally
 
 Install Python 3.11+ and [Ollama](https://ollama.com/download). Start Ollama if it is not already running, then install the model and browser.

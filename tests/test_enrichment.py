@@ -118,3 +118,13 @@ class BrowserTests(unittest.TestCase):
             page.get_by_role("heading", name="Rendered company profile").wait_for()
             self.assertEqual(page.evaluate(DOM)["lines"], ["Rendered company profile", "Dynamic product description"])
             browser.close()
+
+    def test_dom_keeps_team_and_excludes_investor_bios(self):
+        with sync_playwright() as playwright:
+            browser = playwright.chromium.launch()
+            page = browser.new_page()
+            page.set_content("""<main><h2>Our investors</h2><h3>Individual investors</h3>
+                <p>Investor Name</p><p>Other Company Founder</p>
+                <h2>Our team</h2><p>Ada Lovelace</p><p>Chief Technology Officer</p></main>""")
+            self.assertEqual(page.evaluate(DOM)["lines"], ["Our team", "Ada Lovelace", "Chief Technology Officer"])
+            browser.close()

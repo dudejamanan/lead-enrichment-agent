@@ -27,9 +27,18 @@ DOM = """() => {
     const visible = node => node.getClientRects().length && getComputedStyle(node).visibility === 'visible';
     const blocks = 'h1,h2,h3,h4,h5,p,li,dt,dd,blockquote,td,th,div,section';
     const lines = new Set();
+    let investorHeading = null;
     for (const node of root.querySelectorAll(blocks)) {
         if (node.closest(noise) || !visible(node) || node.querySelector(blocks)) continue;
         const line = clean(node.innerText);
+        if (/^H[1-5]$/.test(node.tagName)) {
+            const level = Number(node.tagName[1]);
+            if (investorHeading !== null && level <= investorHeading) investorHeading = null;
+            if (/^(?:(?:our|individual|angel|institutional) )?investors$/i.test(line)) {
+                investorHeading = investorHeading === null ? level : Math.min(investorHeading, level);
+            }
+        }
+        if (investorHeading !== null) continue;
         if (line.length >= 3) lines.add(line.slice(0, 700));
         if (lines.size === 200) break;
     }
@@ -165,7 +174,7 @@ def crawl(browser: Browser, domain: str, max_pages: int, timeout_ms: int = 9000)
             attempts += 1
             log.info("  Fetch %s", url)
             try:
-                response = tab.goto(url, wait_until="domcontentloaded", timeout=timeout_ms)
+                response = tab.goto(url, wait_until="commit", timeout=timeout_ms)
                 if response is None or response.status >= 400:
                     status = response.status if response else "no response"
                     issues.append(f"{url} - {status}")
@@ -185,7 +194,7 @@ def crawl(browser: Browser, domain: str, max_pages: int, timeout_ms: int = 9000)
                             return main ? main.innerText.trim().length >= 150
                                 : !!document.querySelector('h1, h2') && document.body.innerText.trim().length >= 150;
                         }""",
-                        timeout=2500,
+                        timeout=min(timeout_ms, 6000),
                     )
                 except TimeoutError:
                     pass
